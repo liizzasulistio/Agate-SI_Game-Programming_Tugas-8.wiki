@@ -103,29 +103,58 @@ Solusi pertama dipilih agar pemain dapat fokus untuk melakukan _unlock_ pada _re
 ## _3.5 Melakukan upgrade pada resource yang disediakan dengan cara menukarkan koin yang sudah dimiliki_
 Pemain dapat melakukan _upgrade_ pada _resource_ yang sudah di-_unlock_ sebelumnya.
 
-### 3.5.1
+### 3.5.1 Solution 1
+Pada prefabs yang sudah ada akan digunakan kembali, hanya saja _value_ dan teks yang ditampilkan di layar akan diubah menyesuaikan harga dari setiap _resource_. Setelah itu pemain dapat melakukan _upgrade_ jika jumlah koin yang dimiliki oleh pemain cukup.
 
-### 3.5.2
+### 3.5.2 Selected Implementation
+Solusi pertama dipilih karena hanya cara itu yang dapat diimplementasikan untuk saat ini.
 
 ## _3.6 Menampilkan atau memvisualisasikan jumlah gold atau koin yang didapat dari setiap tap-nya_
-###
-###
+Ketika melakukan _tap tap_ pada layar, pemain dapat melihat berapa jumlah koin yang dihasilkan setiap 1 kali _tap_.
+
+### 3.6.1 Solution 1
+Animasi ini menggunakan UI berjenis `Text` yang sudah disediakan oleh Unity dan disimpan sebagai prefab, kemudian untuk _set value_ dari setiap _tap_ ini akan diatur pada _script_ `GameManager`.
+
+### 3.6.2 Selected Implementation
+Solusi pertama dipilih karena teks yang ditampilkan pada layar pemain akan bersifat dinamis, yaitu berubah sesuai _resource_ yang telah di-_unlock_ dan di-_upgrade_ oleh pemain.
 
 ## _3.7 Memberikan animasi gold atau koin yang berputar_
-###
-###
+Pada layar pemain akan menampilkan _gold_ atau koin pada bagian _tap_ yang sedang berputar.
+
+### 3.7.1 Solution 1
+Pada _asset_ koin akan ditambahkan efek animasi berputar dengan memanfaatkan fungsi `LerpUnclamped` dan `Rotate` yang dapat dilihat pada kode berikut ini
+`CoinIcon.transform.localScale = Vector3.LerpUnclamped(CoinIcon.transform.localScale, Vector3.one * 2f, 0.15f);
+CoinIcon.transform.Rotate(0f, 0f, Time.deltaTime * -100f);`
+
+### 3.7.2 Selected Implementation
+Solusi pertama dipilih karena hanya itu yang dapat diimplementasikan untuk saat ini.
 
 ## _3.8 Memuat data pemain yang disimpan dalam penyimpanan lokal_
-###
-###
+Pemain dapat memilih untuk memuat data yang sudah ada di dalam perangkat milik pemain sebelum memulai permainan.
+
+### 3.8.1 Solution 1
+Pada awal mula gim dijalankan pada perangkat pemain, sistem akan membuat PlayerPrefs baru yang akan disimpan dalam format JSON secara otomatis. Jika pemain ingin menggunakan data yang sudah disimpan, maka pemain hanya perlu memilih tombol 'Load from Local' saja.
+
+### 3.8.2 Selected Implementation
+Solusi pertama dipilih karena format JSON itu sendiri cukup ringan dan mudah dipahami.
 
 ## _3.9 Memuat data pemain yang disimpan dalam penyimpanan cloud dengan ID berdasarkan ID perangkat pemain_
-###
-###
+Pemain dapat juga mengunggah progress permainannya ke penyimpanan _cloud_, yang pada gim ini memanfaatkan Firebase.
+
+### 3.9.1 Solution 1
+Jika pemain belum pernah menyimpan progress permainannya dalam penyimpanan _cloud_, maka sistem akan otomatis membuat ID baru berdasarkan ID perangkat yang digunakan oleh pemain. Kemudian, jika ternyata pemain sedang dalam keadaan luring, maka gim akan memuat data yang disimpan dalam penyimpanan lokal terlebih dahulu. Format penyimpanan yang digunakan pun sama, yaitu dalam format JSON.
+
+### 3.9.2 Selected Implementation
+Solusi pertama dipilih karena implementasi dengan menggunakan Firebase tergolong mudah untuk diterapkan.
 
 ## _3.10 Melakukan analytics pemain pada penyimpanan cloud_
-###
-###
+Pada bagian ini, hanya pihak _developer_ saja yang dapat mengakses dan melakukan _analytics_ pemain pada penyimpanan _cloud_.
+
+### 3.10.1 Solution 1
+Hasil dari setiap pemilihan penyimpanan pada _cloud_ akan secara otomatis disimpan dan memanfaatkan fitur yang disediakan oleh Firebase.
+
+### 3.10.2 Selected Implementation
+Solusi pertama dipilih karena kompatibilitasnya dan implementasinya mudah digunakan pada Unity.
 
 # 4. Technical Design
 Pada bab ini akan membahas desain-desain yang digunakan pada pengembangan gim ini.
@@ -137,6 +166,19 @@ Pada bab ini akan membahas desain-desain yang digunakan pada pengembangan gim in
 ![Activity Diagram](https://user-images.githubusercontent.com/58472359/136216086-fe929266-a954-446a-bf05-93e59fcbecf0.jpg)
 
 # 5. Administrative Data
+Dikarenakan gim ini hanya memanfaatkan Firebase dalam pengembangannya, maka detail yang ada pun hanyalah detail Firebase.
+
+## 5.1 Firebase (Database)
+| Item(s) | Description |
+| --- | --- |
+| Email | l*******@gmail.com |
+| Password | **************** |
+| Project Name | DILo Incremental Game |
+| Project ID | dilo---incremental-game-a8744 |
+| Project Number | 63059149482 |
+| Default GCP Resource Location |  nam5 (us-central) |
+| App ID | 1:63059149482:android:cb0b5662bc6da3c06946d3 |
+| Package Name | com.dilo.incrementalgame |
 
 # 6. Reusable Codes
 Pada saat gim dan dokumen ini dibuat, tidak ada _reusable codes_ yang digunakan dalam pengembangan gim ini.
