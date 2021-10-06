@@ -81,11 +81,10 @@ Pemain dapat mengumpulkan _gold_ dengan cara melakukan _tap tap_ pada layar pera
 Pada bab ini akan membahas desain-desain yang digunakan pada pengembangan gim ini.
 
 ## _4.1 Class Diagram_
-![Class Diagram](https://imgur.com/a/5ofrIfl)
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/5ofrIfl" data-context="false" ><a href="//imgur.com/a/5ofrIfl"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+![Class Diagram](https://user-images.githubusercontent.com/58472359/136216051-e522d243-e204-40e0-b871-7537b3232185.jpg)
 
 ## _4.2 Activity Diagram_
-![Activity Diagram](https://imgur.com/a/2kaw4sd)
+![Activity Diagram](https://user-images.githubusercontent.com/58472359/136216086-fe929266-a954-446a-bf05-93e59fcbecf0.jpg)
 
 # 5. Administrative Data
 # 6. Reusable Codes
