@@ -74,20 +74,38 @@ Menggunakan gameObject dengan tipe Image sebagai _child_ dari Canvas, kemudian m
 Solusi pertama dipilih karena _interface_ `IPointerDownHandler` akan langsung menyesuaikan secara otomatis dengan _canvas_.
 
 ## _3.2 Mendapatkan gold atau koin secara pasif_
+Pada game ini, pemain juga bisa mendapatkan gold atau koin secara pasif.
+
 ### 3.2.1 Solution 1
+Variable `AutoCollectPercentage` diset di awal kemudian dibuat berada di antara 0f sampai 1f. Setelah itu, _libray_ `Time.unscaledDeltaTime` digunakan untuk mendapatkan koin tiap detiknya dan menjalankan fungsi `CollectPerSecond`. Kemudian koin yang sudah didapatkan akan ikut dijumlahkan pada total koin milik pemain dan jumlah tersebut akan dibulatkan menjadi angka desimal dengan 1 angka di balakan koma.
+
 ### 3.2.2 Selected Implementation
+Solusi pertama dipilih karena _library_ `Time` yang sudah disediakan oleh Unity cukup efisien dalam pengaplikasiannya.
 
 ## _3.3 Menampilkan daftar resource yang disediakan dalam gim_
-###
-###
+Pada gim ini, pemain dapat melihat daftar _resource_ apa saja yang dapat dimanfaatkan dalam menambah _boost_ dari koin yang di-_tap_ oleh pemain.
+
+### 3.3.1 Solution 1
+_Resource_ yang akan ditampilkan, dibuat dengan menggunakan gameObject `Button` yang telah disediakan oleh Unity. Kemudian _assign value_ akan dimasukkan melalui _source code_ yang ada, sehingga tampilan dari _button_ nantinya akan menjadi fleksibel. Setelah itu, tambahkan _listener_ agar _button_ tersebut dapat ditekan oleh pemain. Kemudian hasil dari pembuatan gameObject dan script ini akan disimpan pada prefab.
+
+### 3.3.2 Selected Implementation
+Solusi pertama dipilih karena implementasinya cenderung mudah dan efisien karena pergantian teks pada _button_ dapat dilakukan secara dinamis.
 
 ## _3.4 Melakukan unlock pada resource yang disediakan dengan cara menukarkan koin yang sudah dimiliki_
-###
-###
+Pemain dapat melakukan _unlock_ pada _resource_ yang ada untuk mempercepat penambahan koin yang dimiliki pemain.
+
+### 3.4.1 Solution 1
+Pada _initial resource_ beberapa _resource_ tidak ditampilkan pada layar sebelum pemain melakukan _unlock_ pada _resource_ tersebut. Kemudian, jika pemain sudah melakukan _unlock_, maka _resource_ yang memiliki harga lebih tinggi akan tampil. Jika koin yang dimiliki oleh pemain kurang, maka pemain tidak dapat melakukan _unlock_, jika jumlah koin lebih dari samadengan harga _resource_ maka pemain dapat melakukan _unlock_ pada _resource_ tersebut.
+
+### 3.4.2 Selected Implementation
+Solusi pertama dipilih agar pemain dapat fokus untuk melakukan _unlock_ pada _resource_ yang harganya lebih murah terlebih dahulu.
 
 ## _3.5 Melakukan upgrade pada resource yang disediakan dengan cara menukarkan koin yang sudah dimiliki_
-###
-###
+Pemain dapat melakukan _upgrade_ pada _resource_ yang sudah di-_unlock_ sebelumnya.
+
+### 3.5.1
+
+### 3.5.2
 
 ## _3.6 Menampilkan atau memvisualisasikan jumlah gold atau koin yang didapat dari setiap tap-nya_
 ###
