@@ -22,8 +22,8 @@ Pada gim ini akan mengimplementasikan fitur-fitur di bawah ini:
 - Mendapatkan _gold_ atau koin dengan menggunakan _right click mouse_ atau _finger touch_.
 - Mendapatkan _gold_ atau koin secara pasif.
 - Menampilkan daftar _resource_ yang disediakan dalam gim.
-- Melakukan _unlock_ pada _resource_ yang disediakan dengan cara menukarnya dengan koin yang sudah dimiliki.
-- Melakukan _upgrade_ pada _resource_ yang disediakan dengan cara menukarnya dengan koin yang sudah dimiliki.
+- Melakukan _unlock_ pada _resource_ yang disediakan dengan cara menukarkan koin yang sudah dimiliki.
+- Melakukan _upgrade_ pada _resource_ yang disediakan dengan cara menukarkan koin yang sudah dimiliki.
 - Menampilkan atau memvisualisasikan jumlah _gold_ atau koin yang didapat dari setiap _tap_-nya.
 - Memberikan animasi _gold_ atau koin yang berputar.
 - Memuat data pemain yang disimpan dalam penyimpanan lokal.
@@ -64,18 +64,50 @@ Gim ini dibuat menggunakan Unity _game engine_ dengan _workspace_ 2D. Adapun pen
 # 3. Technical Feature
 Pada bab ini akan membahas fitur-fitur apa saja yang digunakan pada gim ini.
 
-## _3.1 Mendapatkan _gold_ atau koin dengan menggunakan _right click mouse_ atau _finger touch_ _
-Pemain dapat mengumpulkan _gold_ dengan cara melakukan _tap tap_ pada layar perangkat, jumlah koin yang didapat berdasarkan _unlocked resource_ maupun _upgraded resource_
+## _3.1 Mendapatkan gold atau koin dengan menggunakan right click mouse atau finger touch_
+Pemain dapat mengumpulkan _gold_ dengan cara melakukan _tap tap_ pada layar perangkat, jumlah koin yang didapat berdasarkan _unlocked resource_ maupun _upgraded resource_.
 
-### 3.1.1 
-### 3.1.2
-### 3.1.3
+### 3.1.1 Solution 1
+Menggunakan gameObject dengan tipe Image sebagai _child_ dari Canvas, kemudian melakukan implementasi dari _interface_ `IPointerDownHandler` agar gim dapat mendeteksi _mouse click_ yang sedang berjalan sampai _mouse_ itu terangkat. Kemudian hasil dari klik yang dilakukan pada area ini akan dijumlah. Setelah itu, _asset_ koin dimasukkan ke dalam area sebagai visualisasi dari _gold_ atau koin yang sedang dikumpulkan.
 
+### 3.1.2 Selected Implementation
+Solusi pertama dipilih karena _interface_ `IPointerDownHandler` akan langsung menyesuaikan secara otomatis dengan _canvas_.
 
-## 3.2
-## 3.3
-## 3.4
-## 3.5
+## _3.2 Mendapatkan gold atau koin secara pasif_
+### 3.2.1 Solution 1
+### 3.2.2 Selected Implementation
+
+## _3.3 Menampilkan daftar resource yang disediakan dalam gim_
+###
+###
+
+## _3.4 Melakukan unlock pada resource yang disediakan dengan cara menukarkan koin yang sudah dimiliki_
+###
+###
+
+## _3.5 Melakukan upgrade pada resource yang disediakan dengan cara menukarkan koin yang sudah dimiliki_
+###
+###
+
+## _3.6 Menampilkan atau memvisualisasikan jumlah gold atau koin yang didapat dari setiap tap-nya_
+###
+###
+
+## _3.7 Memberikan animasi gold atau koin yang berputar_
+###
+###
+
+## _3.8 Memuat data pemain yang disimpan dalam penyimpanan lokal_
+###
+###
+
+## _3.9 Memuat data pemain yang disimpan dalam penyimpanan cloud dengan ID berdasarkan ID perangkat pemain_
+###
+###
+
+## _3.10 Melakukan analytics pemain pada penyimpanan cloud_
+###
+###
 
 # 4. Technical Design
 Pada bab ini akan membahas desain-desain yang digunakan pada pengembangan gim ini.
@@ -87,5 +119,9 @@ Pada bab ini akan membahas desain-desain yang digunakan pada pengembangan gim in
 ![Activity Diagram](https://user-images.githubusercontent.com/58472359/136216086-fe929266-a954-446a-bf05-93e59fcbecf0.jpg)
 
 # 5. Administrative Data
+
 # 6. Reusable Codes
+Pada saat gim dan dokumen ini dibuat, tidak ada _reusable codes_ yang digunakan dalam pengembangan gim ini.
+
 # 7. Other Notes
+Hasil akhir dari gim ini diimplementasikan pada perangkat dengan sistem operasi Android, namun pada proses pembuatan dan pengecekannya menggunakan perangkat dengan sistem operasi macOS Mojave (versi 10.14.6).
