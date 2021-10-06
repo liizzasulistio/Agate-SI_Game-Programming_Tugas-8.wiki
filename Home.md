@@ -58,5 +58,5 @@ Gim ini dibuat menggunakan Unity _game engine_ dengan _workspace_ 2D. Adapun pen
 | - | - |
 | --- | --- |
 | **Platform** | Android/_mobile_ |
-| **Programming Language | C# |
+| **Programming Language** | C# |
 
