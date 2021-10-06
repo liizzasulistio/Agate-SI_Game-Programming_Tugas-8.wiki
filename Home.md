@@ -3,8 +3,9 @@
 
 | Time | Ver | Author | Changes |
 | --- | --- | --- | --- |
-| 04-10-2021 | 1.0 | Lii'zza Sulistio | Initial Document |
+| 04-10-2021 | 1.0 | Lii'zza Sulistio | _Initial Document_ |
 | 06-10-2021 | 1.1 | Lii'zza Sulistio | Menambahkan _Introduction_ dan _Technical Overview_ |
+| 06-10-20201 | 1.2 | Lii'zza Sulistio | Menambahkan _Technical Feature_, _Technical Design_, _Administrative Data_, _Reusable Codes_, dan _Other Notes_ |
 
 # Table of Content
 Dapat dilihat pada _sidebar_ yang ada di samping halaman ini.
@@ -60,3 +61,31 @@ Gim ini dibuat menggunakan Unity _game engine_ dengan _workspace_ 2D. Adapun pen
 | **Platform** | Android/_mobile_ |
 | **Programming Language** | C# |
 
+# 3. Technical Feature
+Pada bab ini akan membahas fitur-fitur apa saja yang digunakan pada gim ini.
+
+## _3.1 Mendapatkan _gold_ atau koin dengan menggunakan _right click mouse_ atau _finger touch_ _
+Pemain dapat mengumpulkan _gold_ dengan cara melakukan _tap tap_ pada layar perangkat, jumlah koin yang didapat berdasarkan _unlocked resource_ maupun _upgraded resource_
+
+### 3.1.1 
+### 3.1.2
+### 3.1.3
+
+
+## 3.2
+## 3.3
+## 3.4
+## 3.5
+
+# 4. Technical Design
+Pada bab ini akan membahas desain-desain yang digunakan pada pengembangan gim ini.
+
+## _4.1 Class Diagram_
+![Class Diagram](https://imgur.com/a/5ofrIfl)
+
+## _4.2 Activity Diagram_
+![Activity Diagram](https://imgur.com/a/2kaw4sd)
+
+# 5. Administrative Data
+# 6. Reusable Codes
+# 7. Other Notes
