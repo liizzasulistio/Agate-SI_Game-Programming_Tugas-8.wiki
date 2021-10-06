@@ -82,6 +82,7 @@ Pada bab ini akan membahas desain-desain yang digunakan pada pengembangan gim in
 
 ## _4.1 Class Diagram_
 ![Class Diagram](https://imgur.com/a/5ofrIfl)
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/5ofrIfl" data-context="false" ><a href="//imgur.com/a/5ofrIfl"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
 
 ## _4.2 Activity Diagram_
 ![Activity Diagram](https://imgur.com/a/2kaw4sd)
